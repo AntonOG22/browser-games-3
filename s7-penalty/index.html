@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Spot Kick Duel — Penalty Shootout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <style>
+    html, body { margin:0; padding:0; height:100%; background:#0b0f1a; overflow:hidden; }
+    #game { width:100vw; height:100vh; }
+    .hint {
+      position: fixed; left: 12px; bottom: 12px; color: #a6c6ff;
+      font: 12px/1.2 system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      opacity: .9; text-shadow: 0 1px 2px rgba(0,0,0,.5); user-select: none;
+    }
+  </style>
+  <!-- Phaser 3.60.x -->
+  <script src="lib/phaser-3.60.0.min.js"></script>
+</head>
+<body>
+  <div id="game"></div>
+  <div class="hint">Tip: Use ◀ / ▶ to choose Aim/Dive, Space to Kick/Dive. Mobile buttons included.</div>
+
+  
+<script type="module" src="bundle.js"></script></body>
+</html>
