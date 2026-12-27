@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>bike-bros</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}canvas{width:100%;height:100%;display:block}#p{position:fixed;left:0;right:0;bottom:8%;text-align:center;color:#fff;font:16px sans-serif}</style></head>
+<body><canvas id="unity-canvas" tabindex="-1"></canvas><div id="p">Lädt…</div>
+<script src="Build/96b075ebac401afce219dcbac451e193.loader.js"></script>
+<script>
+createUnityInstance(document.getElementById("unity-canvas"), {"dataUrl": "Build/d2d4abcbed33b53ddbc49506d4beba91.data", "frameworkUrl": "Build/c89429ecd0bc28dba38b6ba49b789706.framework.js", "codeUrl": "Build/1335248c0b322785ee6a5fc8e217125b.wasm", "streamingAssetsUrl": "StreamingAssets", "companyName": "game", "productName": "bike-bros", "productVersion": "1.0"}, function (v) { document.getElementById("p").textContent = "Lädt… " + Math.round(v * 100) + " %"; })
+  .then(function (i) { window.unityInstance = window.unityGame = i; document.getElementById("p").remove(); })
+  .catch(function (e) { document.getElementById("p").textContent = "Fehler: " + e; });
+</script></body></html>

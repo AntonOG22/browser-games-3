@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>nsr-street-car-racing</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}canvas{width:100%;height:100%;display:block}#p{position:fixed;left:0;right:0;bottom:8%;text-align:center;color:#fff;font:16px sans-serif}</style></head>
+<body><canvas id="unity-canvas" tabindex="-1"></canvas><div id="p">Lädt…</div>
+<script src="Build/nsr.loader.js"></script>
+<script>
+createUnityInstance(document.getElementById("unity-canvas"), {"dataUrl": "Build/nsr.data", "frameworkUrl": "Build/nsr.framework.js", "codeUrl": "Build/nsr.wasm", "streamingAssetsUrl": "StreamingAssets", "companyName": "game", "productName": "nsr-street-car-racing", "productVersion": "1.0"}, function (v) { document.getElementById("p").textContent = "Lädt… " + Math.round(v * 100) + " %"; })
+  .then(function (i) { window.unityInstance = window.unityGame = i; document.getElementById("p").remove(); })
+  .catch(function (e) { document.getElementById("p").textContent = "Fehler: " + e; });
+</script></body></html>

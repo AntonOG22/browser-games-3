@@ -1,0 +1,11 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ninja-slash</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}canvas{width:100%;height:100%;display:block}#p{position:fixed;left:0;right:0;bottom:8%;text-align:center;color:#fff;font:16px sans-serif}</style></head>
+<body><canvas id="unity-canvas" tabindex="-1"></canvas><div id="p">Lädt…</div>
+<script src="scripts/v2/poki-bridge.js"></script>
+<script src="Build/55f9950a7c16056faac242dc599b3fba.loader.js"></script>
+<script>
+createUnityInstance(document.getElementById("unity-canvas"), {"dataUrl": "Build/57f6057dfb27c10e08b7979fc56c4349.data", "frameworkUrl": "Build/982e557b69921f767fb9769ffac86a43.framework.js", "codeUrl": "Build/a0d03d1e02f11511e1758e6564f4c070.wasm", "streamingAssetsUrl": "StreamingAssets", "companyName": "game", "productName": "ninja-slash", "productVersion": "1.0"}, function (v) { document.getElementById("p").textContent = "Lädt… " + Math.round(v * 100) + " %"; })
+  .then(function (i) { window.unityInstance = window.unityGame = i; document.getElementById("p").remove(); })
+  .catch(function (e) { document.getElementById("p").textContent = "Fehler: " + e; });
+</script></body></html>
